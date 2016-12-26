@@ -1,7 +1,5 @@
 All misc stuff for server side administration
 
-1. [[Port knocking|portknocking]]
-
 ## [Port knocking](portknocking)
 
 >Le port-knocking est une méthode permettant de modifier le comportement d'un firewall en temps réel pour provoquer >l'ouverture d'un port suite au lancement préalable d'une suite de connexions sur des ports distincts dans le bon >ordre, à l'instar d'un code frappé à une porte.
