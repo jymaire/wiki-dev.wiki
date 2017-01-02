@@ -11,4 +11,4 @@ FR
 Security
 * https://www.incapsula.com/blog/
 
-More links on my twitter account (not very active): https://twitter.com/jymaire
+More links on my twitter account: https://twitter.com/jymaire
