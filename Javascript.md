@@ -1,3 +1,8 @@
+## AngularJS
+### Debug
+Chrome plugin: Batarang https://chrome.google.com/webstore/detail/angularjs-batarang/ighdmehidhipcmcojjgiloacoafjmpfk
+Firefox plugin: AngScope https://github.com/kosprov/AngScope
+
 ## Test
 Mocha vs Jasmine
 > Jasmine
