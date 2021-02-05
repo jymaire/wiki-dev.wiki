@@ -7,8 +7,7 @@ EN:
 FR
 * http://korben.info/
 * http://blog.fgribreau.com/
+* https://xavki.blog/
 
 Security
 * https://www.incapsula.com/blog/
-
-More links on my twitter account: https://twitter.com/jymaire
