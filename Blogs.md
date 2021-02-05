@@ -8,6 +8,7 @@ FR
 * http://korben.info/
 * http://blog.fgribreau.com/
 * https://xavki.blog/
+* https://www.journalduhacker.net/
 
 Security
 * https://www.incapsula.com/blog/
