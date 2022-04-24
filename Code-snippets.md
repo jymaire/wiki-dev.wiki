@@ -1,0 +1,16 @@
+Divers code snippets
+
+## Mettre à jour docker-compose (installé via curl)
+
+procédure dans le cas où l'installation n'a pas été faite via apt.
+
+Trouver où le binaire avec which `which docker-compose`
+(`/usr/bin/docker-compose` pour moi)
+
+Télécharger la dernière version sur https://github.com/docker/compose/releases  (docker-compose-linux-x86_64 pour moi)
+
+Passer l'archive en mode exécutable `sudo chmod 755 docker-compose-linux-x86_64`
+
+Supprimer l'ancienne version `sudo rm /usr/bin/docker-compose`
+
+Mettre la nouvelle archive à la place `sudo mv docker-compose-linux-x86_64 /usr/bin/docker-compose`
