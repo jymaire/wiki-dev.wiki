@@ -1,5 +1,14 @@
 Divers code snippets
 
+
+## Misc Linux
+
+### SCP
+
+Récupérer un fichier sur un serveur distant
+`scp user@remoteAddr:/chemin/fichier/remote nomEnLocal`
+
+
 ## Mettre à jour docker-compose (installé via curl)
 
 procédure dans le cas où l'installation n'a pas été faite via apt.
