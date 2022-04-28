@@ -9,6 +9,15 @@ Récupérer un fichier sur un serveur distant
 `scp user@remoteAddr:/chemin/fichier/remote nomEnLocal`
 
 
+## Docker
+
+Pour faire du ménage sur docker :
+docker-compose down (ou autre manière d'arrêter tous les containers)
+
+docker system prune -a
+
+docker volume prune
+
 ## Mettre à jour docker-compose (installé via curl)
 
 procédure dans le cas où l'installation n'a pas été faite via apt.
