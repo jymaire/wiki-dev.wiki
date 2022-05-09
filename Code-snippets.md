@@ -32,3 +32,14 @@ Passer l'archive en mode exécutable `sudo chmod 755 docker-compose-linux-x86_64
 Supprimer l'ancienne version `sudo rm /usr/bin/docker-compose`
 
 Mettre la nouvelle archive à la place `sudo mv docker-compose-linux-x86_64 /usr/bin/docker-compose`
+
+
+## Misc ES
+
+Voir la place sur chaque noeud : 
+
+`GET _cat/allocation?v&s=disk.percent`
+
+Voir les shards les plus gros : 
+
+`GET _cat/shards?v&s=store:desc`
