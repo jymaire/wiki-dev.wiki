@@ -18,6 +18,10 @@ docker system prune -a
 
 docker volume prune
 
+Pour arrêter tous les containers :
+
+docker ps -q
+
 ## Mettre à jour docker-compose (installé via curl)
 
 procédure dans le cas où l'installation n'a pas été faite via apt.
