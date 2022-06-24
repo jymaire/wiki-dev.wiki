@@ -52,3 +52,7 @@ Voir la place sur chaque noeud :
 Voir les shards les plus gros : 
 
 `GET _cat/shards?v&s=store:desc`
+
+Pour voir les ré allocations de shards en cours :
+
+`GET /_cat/recovery?v&s=start_time:desc&h=start_time,time,bytes_percent,translog_ops_percent,index,shard,type,source_host,target_host&active_only`
