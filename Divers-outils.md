@@ -8,3 +8,6 @@ Outil cross plateformes et très facile à prendre en main pour synchroniser des
 
 ## Zim - https://zim-wiki.org/
 Petit wiki en local, idéal pour prises de notes ou mémo.
+
+## Github
+Lien expliquant comment unwatch un repo https://www.reddit.com/r/github/comments/s94j47/how_to_unwatch/
