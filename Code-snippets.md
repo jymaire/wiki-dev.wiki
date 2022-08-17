@@ -56,3 +56,10 @@ Voir les shards les plus gros :
 Pour voir les ré allocations de shards en cours :
 
 `GET /_cat/recovery?v&s=start_time:desc&h=start_time,time,bytes_percent,translog_ops_percent,index,shard,type,source_host,target_host&active_only`
+
+# Git
+
+Pour ignorer un fichier qui est suivi  
+`git update-index --skip-worktree <file>`
+
+source : https://stackoverflow.com/questions/1274057/how-do-i-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore
