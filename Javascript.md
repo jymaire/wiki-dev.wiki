@@ -1,3 +1,10 @@
+## JS
+
+https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+
+
+
+
 ## AngularJS
 ### Debug
 Chrome plugin: Batarang https://chrome.google.com/webstore/detail/angularjs-batarang/ighdmehidhipcmcojjgiloacoafjmpfk
