@@ -63,3 +63,5 @@ Pour ignorer un fichier qui est suivi
 `git update-index --skip-worktree <file>`
 
 source : https://stackoverflow.com/questions/1274057/how-do-i-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore
+
+git reset --hard origin/master pour remetttre  à jour avec master distant
