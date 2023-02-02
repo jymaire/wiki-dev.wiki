@@ -10,6 +10,8 @@ On va utiliser soit du [Callable<T>](https://docs.oracle.com/en/java/javase/17/d
 
 Il faut bien penser à supprimer le pool de thread à l'extinction de l'application, sinon la JVM ne va pas s'arrêter.
 
+Certaines variables ne sont pas partagées entre les différents threads.
+
 ## Tests
 
 Mockito possède une méthode timeout qui permet d'attendre qu'une méthode soit appelée.
