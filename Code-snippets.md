@@ -26,6 +26,10 @@ Pour empêcher qu'un container démarre tout seul au démarrage
 
 docker update --restart=no _containerId_
 
+Arrêter et supprimer tous les containers : 
+docker stop $(docker ps -aq)
+docker rm $(docker ps -aq)
+
 
 ## Mettre à jour docker-compose (installé via curl)
 
