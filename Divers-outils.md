@@ -11,6 +11,7 @@ Petit wiki en local, idéal pour prises de notes ou mémo.
 
 ## Github
 Lien expliquant comment unwatch un repo https://www.reddit.com/r/github/comments/s94j47/how_to_unwatch/
+
 Partage de clé publique via profile Github (ou Gitlab) https://github.com/jymaire.keys
 
 ## Non testé, à essayer
