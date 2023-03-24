@@ -11,3 +11,6 @@ Petit wiki en local, idéal pour prises de notes ou mémo.
 
 ## Github
 Lien expliquant comment unwatch un repo https://www.reddit.com/r/github/comments/s94j47/how_to_unwatch/
+
+## Non testé, à essayer
+https://debezium.io/ => pour streamer les events d'une BDD
