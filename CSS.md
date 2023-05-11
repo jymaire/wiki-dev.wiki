@@ -1,3 +1,6 @@
+
+# Les bases du CSS
+
 notes de https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started
 
 "li em" : sélection des em qui sont dans des li.
@@ -5,3 +8,5 @@ notes de https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_
 "h1 + p" : sélection des p qui sont dans h1 ET juste en dessous du h1 (à la suite)
 
 "li.special" : sélection des li qui ont la classe li
+
+"a:visited" : ":" permet de préciser un état. Ici un lien qui a été visité
