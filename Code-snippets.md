@@ -8,6 +8,9 @@ Divers code snippets
 Récupérer un fichier sur un serveur distant
 `scp user@remoteAddr:/chemin/fichier/remote nomEnLocal`
 
+Envoyer un fichier sur un serveur distant
+`scp nomEnLocal.txt remote_username@ip:/remote/directory`
+
 
 ## Docker
 
