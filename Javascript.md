@@ -42,3 +42,6 @@ Mocha vs Jasmine
 >    Newer to the field, so support might be lacking in certain areas
 
 source: https://github.com/kgroat/javascript-test-framework-comparison
+
+
+https://www.julienpradet.fr/tutoriels/introduction-a-rxjs/
