@@ -5,3 +5,8 @@ Notion qui permet de mesurer la complexité d'un code. Plus ce chiffre sera éle
 ## TDD (test driven development)
 
 Approche de développement qui consiste (entre autres) à commencer par écrire les tests correspondants à la fonctionnalité à créer avant le code métier.
+
+
+## MR
+
+comment faire un bon message de retour de MR https://conventionalcomments.org/
