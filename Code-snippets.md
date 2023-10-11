@@ -11,6 +11,9 @@ Récupérer un fichier sur un serveur distant
 Envoyer un fichier sur un serveur distant
 `scp nomEnLocal.txt remote_username@ip:/remote/directory`
 
+## VG
+pvdisplay pour voir les volumes physiques
+pvresize /dev/endroit pour le retailler
 
 ## Docker
 
