@@ -16,3 +16,6 @@ Partage de clé publique via profile Github (ou Gitlab) https://github.com/jymai
 
 ## Non testé, à essayer
 https://debezium.io/ => pour streamer les events d'une BDD
+
+## autre 
+https://youtrack.jetbrains.com/issue/IDEA-269281/Unable-to-exit-VI-in-terminal
