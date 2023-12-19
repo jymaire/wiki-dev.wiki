@@ -36,6 +36,12 @@ Arrêter et supprimer tous les containers :
 docker stop $(docker ps -aq)
 docker rm $(docker ps -aq)
 
+Logs : 
+docker logs hashDuContainer --follow --since 1m
+(pour avoir les logs en tail avec un historique d'une minute au départ)
+
+Bash
+docker exec -it hashDuContainer  bash
 
 ## Mettre à jour docker-compose (installé via curl)
 
