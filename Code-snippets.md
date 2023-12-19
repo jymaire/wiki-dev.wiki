@@ -83,3 +83,5 @@ source : https://stackoverflow.com/questions/1274057/how-do-i-make-git-forget-ab
 git reset --hard origin/master pour remetttre  à jour avec master distant
 
 git remote prune origin  pour supprimer toutes les branches qui ne sont pas en remote
+
+git config --global --add --bool push.autoSetupRemote true
