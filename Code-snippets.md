@@ -85,3 +85,5 @@ git reset --hard origin/master pour remetttre  à jour avec master distant
 git remote prune origin  pour supprimer toutes les branches qui ne sont pas en remote
 
 git config --global --add --bool push.autoSetupRemote true
+
+en cas de problème sur un fetch _(unable to update local ref)_ , faire un _git gc --prune=now_ et un _git remote prune origin_
