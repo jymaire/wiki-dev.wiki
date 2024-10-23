@@ -2,6 +2,9 @@ Pour récupérer seulement quelques champs via Spring Data JPA, on peut utiliser
 
 https://docs.spring.io/spring-data/jpa/reference/repositories/projections.html
 
+(soit en déclarant des interfaces, soit en déclarant des records)
+
+
 # Thread Local
 
 But : stocker des données pour les traitements effectués dans un thread
