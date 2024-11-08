@@ -36,3 +36,9 @@ const doubleCount: Signal<number> = computed(() => count() * 2);
 ```
 
 Les valeurs ne sont pas forcement recalculées à chaque fois. Il y a un cache, qui est invalidé si nécessaire. C'est lors de l'appel suivant que la valeur est recalculée.
+
+## NGXS
+
+Le store est un gestionnaire d'état global qui "dispatche" les actions que les conteneurs d'états écoutent. Il fournit une manière de choisir des tranches de données depuis un état global.
+
+WIP : Qu'est ce qu'un "conteneur d'états" ?
