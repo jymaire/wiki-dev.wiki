@@ -7,6 +7,6 @@ notes de https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_
 
 "h1 + p" : sélection des p qui sont dans h1 ET juste en dessous du h1 (à la suite)
 
-"li.special" : sélection des li qui ont la classe li
+"li.special" : sélection des li qui ont la classe special
 
 "a:visited" : ":" permet de préciser un état. Ici un lien qui a été visité
