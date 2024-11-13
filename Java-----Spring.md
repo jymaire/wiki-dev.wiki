@@ -10,3 +10,9 @@ https://docs.spring.io/spring-data/jpa/reference/repositories/projections.html
 But : stocker des données pour les traitements effectués dans un thread
 
 Bien penser à déclarer la variable ThreadLocal en static (question de perf) et à nettoyer après
+
+# Validation de données
+
+https://medium.com/googledeveloperseurope/advanced-jakarta-3-0-validation-pretty-little-magic-ull-fall-in-love-with-21969ff3006a
+
+Pour valider des données (par exemple en entrée d'un controleur Rest ou d'un consumer Kafka), on peut ajouter des annotations sur le DTO. Il existe certaines annotations pré codées (@NotNull par exemple) mais il est possible d'en coder des spécifiques avec une classe implémentant ConstraintValidator
