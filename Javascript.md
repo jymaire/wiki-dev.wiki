@@ -45,3 +45,7 @@ source: https://github.com/kgroat/javascript-test-framework-comparison
 
 
 https://www.julienpradet.fr/tutoriels/introduction-a-rxjs/
+
+## sucre syntaxique 
+
+https://www.trevorlasn.com/blog/javascript-nullish-coalescing-assignment-operator
