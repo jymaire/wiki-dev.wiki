@@ -11,4 +11,4 @@ notes de https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_
 
 "a:visited" : ":" permet de préciser un état. Ici un lien qui a été visité
 
-# : match un id d'attribut spécifique
+"#" : match un id d'attribut spécifique
