@@ -16,3 +16,16 @@ Bien penser à déclarer la variable ThreadLocal en static (question de perf) et
 https://medium.com/googledeveloperseurope/advanced-jakarta-3-0-validation-pretty-little-magic-ull-fall-in-love-with-21969ff3006a
 
 Pour valider des données (par exemple en entrée d'un controleur Rest ou d'un consumer Kafka), on peut ajouter des annotations sur le DTO. Il existe certaines annotations pré codées (@NotNull par exemple) mais il est possible d'en coder des spécifiques avec une classe implémentant ConstraintValidator
+
+# TU, liste
+
+Si on une liste d'objets sur lesquels on veut faire des assertions, par exemple une liste de livres, on peut faire
+
+```
+assertThat(books)
+.extracting(Book::getTitle, Book::getLanguage, Book::getAuthor)
+.containsExactlyInAnyOrder(
+tuple("LoTR","English","JRR Tolkien"),
+tuple("La nuit des temps", "French", "Barjavel"));
+
+```
