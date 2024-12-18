@@ -29,3 +29,7 @@ tuple("LoTR","English","JRR Tolkien"),
 tuple("La nuit des temps", "French", "Barjavel"));
 
 ```
+
+# Lecture
+
+https://ivan.canet.dev/blog/2024/10/07/flee-throwable.html
