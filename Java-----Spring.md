@@ -33,3 +33,5 @@ tuple("La nuit des temps", "French", "Barjavel"));
 # Lecture
 
 https://ivan.canet.dev/blog/2024/10/07/flee-throwable.html
+
+https://medium.com/@wakefulinsomnia/how-does-java-classloader-system-work-82eaf378f73b
