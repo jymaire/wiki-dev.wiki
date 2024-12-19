@@ -42,3 +42,9 @@ Les valeurs ne sont pas forcement recalculées à chaque fois. Il y a un cache, 
 Le store est un gestionnaire d'état global qui "dispatche" les actions que les conteneurs d'états écoutent. Il fournit une manière de choisir des tranches de données depuis un état global.
 
 WIP : Qu'est ce qu'un "conteneur d'états" ?
+
+# Misc JS
+
+https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+
+https://www.trevorlasn.com/blog/javascript-nullish-coalescing-assignment-operator
