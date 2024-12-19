@@ -21,3 +21,6 @@ SQL
 
 Kafka
 * https://strimzi.io/blog/2021/12/17/kafka-segment-retention/
+
+Message MR
+* https://conventionalcomments.org/
