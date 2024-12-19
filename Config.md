@@ -1,4 +1,14 @@
-Git
+
+
+# Git
+
+## Alias
+
+alias main='git switch main && git pull'
+
+alias rebase='git fetch && git rebase origin/main'
+
+## Agent
 
 For Windows or Linux users, a possible solution is described on [GitHub Docs](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/working-with-ssh-key-passphrases), which I report below for your convenience.
 
