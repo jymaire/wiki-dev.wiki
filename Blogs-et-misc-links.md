@@ -12,3 +12,6 @@ FR
 
 Security
 * https://www.incapsula.com/blog/
+
+Regex (et blog devops)
+* https://blog.stephane-robert.info/docs/developper/expressions-regulieres/
