@@ -15,3 +15,5 @@ notes de https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_
 
 
 https://www.joshwcomeau.com/tutorials/css/
+
+https://www.30secondsofcode.org/css/p/1/
