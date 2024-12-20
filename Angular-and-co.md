@@ -48,3 +48,7 @@ WIP : Qu'est ce qu'un "conteneur d'états" ?
 https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
 
 https://www.trevorlasn.com/blog/javascript-nullish-coalescing-assignment-operator
+
+# Cypress
+
+https://filiphric.com/cypress-basics-check-attributes-value-and-text
