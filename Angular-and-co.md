@@ -1,5 +1,7 @@
 
 
+à lire https://books.ninja-squad.com/angular 
+
 # Observables
 
 Si une variable contient un observable, alors la suffixer par un $
