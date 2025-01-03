@@ -42,6 +42,8 @@ https://docs.spring.io/spring-boot/reference/features/external-config.html#featu
 
 https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk-8-to-21/
 
+https://javaconceptoftheday.com/java-9-try-with-resources-improvements/ (d'autres pages expliquant les changements entre une version et une autre)
+
 # Async en Java
 
 ## Création d'un pool de thread
