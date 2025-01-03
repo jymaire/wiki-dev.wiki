@@ -54,3 +54,7 @@ https://www.trevorlasn.com/blog/javascript-nullish-coalescing-assignment-operato
 # Cypress
 
 https://filiphric.com/cypress-basics-check-attributes-value-and-text
+
+# Pipe
+
+Pour afficher des données dans le template d'une variable, mettre `{{ maVariable | json }}` avec un import de `JsonPipe` dans la section `imports` de `@Component`
