@@ -1,0 +1,1 @@
+https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering?utm_source=substack
