@@ -1,11 +1,19 @@
 # Spring Data
 
+## Projections
+
 Pour récupérer seulement quelques champs via Spring Data JPA, on peut utiliser les projections
 
 https://docs.spring.io/spring-data/jpa/reference/repositories/projections.html
 
 (soit en déclarant des interfaces, soit en déclarant des records)
 
+## Hibernate / Eager
+
+```
+@EntityGraph allows you to define a graph of entities that should be fetched from the database in a single selection for a specific use case. We can define an EntityGraph on the repository method to eagerly fetch the required associations. This makes sure the data is already loaded when the session is open, preventing the LazyInitializationException. Yet, we preserve the benefits of lazy loading, since we have complete control over when the eager fetch is applied.
+```
+source : https://www.tomaszezula.com/optimizing-eager-fetch-with-spring-data-and-entitygraph-annotation/
 
 # Thread Local
 
