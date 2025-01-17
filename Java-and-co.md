@@ -37,9 +37,20 @@ assertThat(books)
 .containsExactlyInAnyOrder(
 tuple("LoTR","English","JRR Tolkien"),
 tuple("La nuit des temps", "French", "Barjavel"));
-
 ```
 
+Si on doit vérifier qu'un message fait partie d'une liste (cas d'un message s'affichant en français en local et en anglais sur la pic), on peut utiliser
+```
+    assertThat(result)
+        .extracting(result::getMessage)
+        .singleElement()
+        .satisfies(
+            m ->
+                assertThat(m)
+                    .containsAnyOf(taille)
+                    .containsAnyOf(taille, "la taille doit être", "size must be"));
+    // "taille" en local sur PC français et "size" sur PIC
+```
 # Lecture
 
 https://ivan.canet.dev/blog/2024/10/07/flee-throwable.html
