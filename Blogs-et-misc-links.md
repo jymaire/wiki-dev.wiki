@@ -27,3 +27,6 @@ Message MR
 
 Créer un lien vers un texte dans une page web
 * https://blog.professeurjoachim.com/billet/2024-12-03-lier-un-fragment-de-texte-dans-une-page-web
+
+Test front
+* https://filiphric.com/blog
