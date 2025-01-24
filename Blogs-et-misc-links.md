@@ -22,8 +22,9 @@ SQL
 Kafka
 * https://strimzi.io/blog/2021/12/17/kafka-segment-retention/
 
-Message MR
+Message MR et commit
 * https://conventionalcomments.org/
+* https://www.conventionalcommits.org/en/v1.0.0/
 
 Créer un lien vers un texte dans une page web
 * https://blog.professeurjoachim.com/billet/2024-12-03-lier-un-fragment-de-texte-dans-une-page-web
