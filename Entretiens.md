@@ -12,4 +12,15 @@ Quelles sont les trois étapes possibles d'une promesse ? (en attente, réalisé
 
 ## Java/Spring
 
-Transaction, Spring Batch, DTO 
+Transaction, Spring Batch, DTO, AOP 
+
+Spring Batch  c’est quoi un chunk ? comment on défini sa valeur ? quelles étapes ? (item reader, processor, writer)
+
+Différence entre JRE et JDK
+
+Différence equals et ==
+
+Qu’est ce qui se passe au niveau mémoire quand je modifie une chaîne de caractères ?
+
+Utilisation de logger ? quoi logger ? quand ?
+
