@@ -86,3 +86,7 @@ Mockito possède une méthode timeout qui permet d'attendre qu'une méthode soit
 ## Bonus
 
 Aller jeter un oeil dans les classes du package java.util.concurrent
+
+# Misc tips
+
+Pour debugger un erreur 400 bad request sur un controller Spring, passer en debug les logs de `org.springframework.web.servlet.mvc.method.annotation`
