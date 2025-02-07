@@ -31,3 +31,6 @@ Créer un lien vers un texte dans une page web
 
 Test front
 * https://filiphric.com/blog
+
+IA 
+* https://academia.hypotheses.org/58766
