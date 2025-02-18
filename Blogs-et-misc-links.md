@@ -16,8 +16,9 @@ Security
 Regex (et blog devops)
 * https://blog.stephane-robert.info/docs/developper/expressions-regulieres/
 
-SQL
+SQL et DB
 * https://www.geek-directeur-technique.com/2023/11/19/bases-de-donnees-le-probleme-n1-en-sql-sous-requetes-dans-le-select
+* https://blog.jetbrains.com/idea/2025/02/database-migrations-in-the-real-world/
 
 Kafka
 * https://strimzi.io/blog/2021/12/17/kafka-segment-retention/
