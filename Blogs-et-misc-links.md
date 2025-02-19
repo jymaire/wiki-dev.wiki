@@ -9,6 +9,7 @@ FR
 * http://blog.fgribreau.com/
 * https://xavki.blog/
 * https://www.journalduhacker.net/
+* https://eventuallycoding.com/
 
 Security
 * https://www.incapsula.com/blog/
