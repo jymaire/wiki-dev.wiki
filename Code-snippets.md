@@ -87,3 +87,7 @@ git remote prune origin  pour supprimer toutes les branches qui ne sont pas en r
 git config --global --add --bool push.autoSetupRemote true
 
 en cas de problème sur un fetch _(unable to update local ref)_ , faire un _git gc --prune=now_ et un _git remote prune origin_
+
+# Web
+
+Pour faire un lien pointant vers une recherche de texte, rajouter `#:~:text=Ma%20recherche` à la fin de l'URL
