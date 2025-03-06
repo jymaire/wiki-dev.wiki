@@ -93,6 +93,8 @@ Pour debugger un erreur 400 bad request sur un controller Spring, passer en debu
 
 # Java core
 
+## Mémoire 
+
 Stack memory : variables locales, appels de méthodes, références de données (si plein : stack overflow). Allocation statique. Valeurs primitives.  N'existe que le temps de l'exécution d'une méthode. Propre à un seul thread.
 
 Heap memory : new objets et données dynamiques au run time, pool de strings, stockage de données. Différentes générations (young, old, permanent) Si plein : out of memory. Nettoyé par GC. Partagée entre les différents threads.
@@ -101,3 +103,10 @@ Heap Size > Stack size
 
 heap : zone sans ordre alors que stack : LIFO (permet de faire de la récursivité)
 https://www.baeldung.com/java-memory-management-interview-questions + https://javamidnight.blogspot.com/2017/11/la-difference-entre-la-memoire-heap-et.html
+
+## Equals Hashcode
+
+Hashcode permet d'être plus performant (surtout si on a beaucoup de champs à comparer dans le equals) car comparaison d'entiers plutôt que champs à champs.
+Si deux objets sont égaux alors ils doivent avoir le même hashcode (réciproque fausse)
+
+https://codegym.cc/fr/groups/posts/fr.264.methodes-equals-et-hashcode-bonnes-pratiques
