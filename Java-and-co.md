@@ -95,6 +95,8 @@ Pour debugger un erreur 400 bad request sur un controller Spring, passer en debu
 
 ## Mémoire 
 
+### Stack / Heap
+
 Stack memory : variables locales, appels de méthodes, références de données (si plein : stack overflow). Allocation statique. Valeurs primitives.  N'existe que le temps de l'exécution d'une méthode. Propre à un seul thread.
 
 Heap memory : new objets et données dynamiques au run time, pool de strings, stockage de données. Différentes générations (young, old, permanent) Si plein : out of memory. Nettoyé par GC. Partagée entre les différents threads.
@@ -103,6 +105,15 @@ Heap Size > Stack size
 
 heap : zone sans ordre alors que stack : LIFO (permet de faire de la récursivité)
 https://www.baeldung.com/java-memory-management-interview-questions + https://javamidnight.blogspot.com/2017/11/la-difference-entre-la-memoire-heap-et.html
+
+### Fuite mémoire
+
+Une fuite mémoire est présente quand des objets sont encore présents dans la heap mais ne sont plus utilisés et ne sont pas nettoyés par le GC (conséquence finale : OutOfMemory Error). GC nettoie que les objets qui ne sont plus référencés.
+
+Parmi les causes, on a les champs static, les ressources non fermées (streams, connexions => bien fermer dans les finally ou faire un try with resources).
+On a aussi une mauvaise implémentation de hashcode/equals qui va empêcher certains caches de fonctionner comme prévu ou bien une mauvaise utilisation des ThreadLocals
+
+https://www.baeldung.com/java-memory-leaks
 
 ## Equals Hashcode
 
