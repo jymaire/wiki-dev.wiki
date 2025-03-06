@@ -90,3 +90,11 @@ Aller jeter un oeil dans les classes du package java.util.concurrent
 # Misc tips
 
 Pour debugger un erreur 400 bad request sur un controller Spring, passer en debug les logs de `org.springframework.web.servlet.mvc.method.annotation`
+
+# Java core
+
+Stack memory : variables locales, appels de méthodes, références de données (si plein : stack overflow). Allocation statique. Valeurs primitives.  N'existe que le temps de l'exécution d'une méthode
+
+Heap memory : new objets et données dynamiques au run time, pool de strings. Différentes générations (young, old, permanent) Si plein : out of memory. Nettoyé par GC
+
+https://www.baeldung.com/java-memory-management-interview-questions
