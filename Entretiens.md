@@ -27,3 +27,5 @@ Utilisation de logger ? quoi logger ? quand ?
 ### Nouveautés Java
 
 21 : Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
+
+Records, Multi lignes strings, mot clé var, Jconsole
