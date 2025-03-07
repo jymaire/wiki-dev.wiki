@@ -26,4 +26,4 @@ Utilisation de logger ? quoi logger ? quand ?
 
 ### Nouveautés Java
 
-Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
+21 : Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
