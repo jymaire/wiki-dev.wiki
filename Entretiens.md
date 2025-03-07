@@ -28,4 +28,4 @@ Utilisation de logger ? quoi logger ? quand ?
 
 21 : Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
 
-Records, Multi lignes strings, mot clé var, Jconsole
+Records, Multi lignes strings (text block), mot clé var, Jconsole, plus de précision sur les NPE
