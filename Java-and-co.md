@@ -95,7 +95,7 @@ Pour debugger un erreur 400 bad request sur un controller Spring, passer en debu
 
 ## Mémoire 
 
-### Stack / Heap
+### Stack / Heap / Metaspace
 
 Stack memory : variables locales, appels de méthodes, références de données (si plein : stack overflow). Allocation statique. Valeurs primitives.  N'existe que le temps de l'exécution d'une méthode. Propre à un seul thread.
 
@@ -105,6 +105,8 @@ Heap Size > Stack size
 
 heap : zone sans ordre alors que stack : LIFO (permet de faire de la récursivité)
 https://www.baeldung.com/java-memory-management-interview-questions + https://javamidnight.blogspot.com/2017/11/la-difference-entre-la-memoire-heap-et.html
+
+Meta Space : pour stocker les méta données. Sa taille peut varier (au contraire de la heap). Remplace la permanent generation depuis Java 8.
 
 ### Fuite mémoire
 
