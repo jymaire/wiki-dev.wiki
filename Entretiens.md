@@ -24,3 +24,6 @@ Qu’est ce qui se passe au niveau mémoire quand je modifie une chaîne de cara
 
 Utilisation de logger ? quoi logger ? quand ?
 
+### Nouveautés Java
+
+Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
