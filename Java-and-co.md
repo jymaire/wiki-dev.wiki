@@ -131,3 +131,15 @@ https://codegym.cc/fr/groups/posts/fr.264.methodes-equals-et-hashcode-bonnes-pra
 Checked exception : celles qu'on va vérifier avec les try/catch (ex : FileNotFound). Erreurs "attendues". (super classe : Exception) Vérifiées à la compilation.
 
 Unchecked exception : erreurs inatendues, type NullPointer (super classe : RuntimeException)
+
+## Multi threading
+
+Le mot clé _synchronize_ a deux rôles :
+- il empêche deux threads de modifier une donnée en même temps
+- il prévient l'ensemble des threads qu'une donnée a été modifiée
+
+=> besoin de synchroniser la lecture ET l'écriture
+
+Le mot clé _volatile_ ne gère pas l'exclusion mutuelle. Il assure qu'un thread va bien lire la version la plus à jour d'une donnée.
+
+i++ n'est pas thread safe car il y a deux opérations en une (une lecture de i et une écriture de i)
