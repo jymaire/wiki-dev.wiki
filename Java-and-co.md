@@ -123,3 +123,9 @@ Hashcode permet d'être plus performant (surtout si on a beaucoup de champs à c
 Si deux objets sont égaux alors ils doivent avoir le même hashcode (réciproque fausse)
 
 https://codegym.cc/fr/groups/posts/fr.264.methodes-equals-et-hashcode-bonnes-pratiques
+
+## Execptions
+
+Checked exception : celles qu'on va vérifier avec les try/catch (ex : FileNotFound). Erreurs "attendues". (super classe : Exception)
+
+Unchecked exception : erreurs inatendues, type NullPointer (super classe : RuntimeException)
