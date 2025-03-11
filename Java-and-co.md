@@ -126,6 +126,6 @@ https://codegym.cc/fr/groups/posts/fr.264.methodes-equals-et-hashcode-bonnes-pra
 
 ## Execptions
 
-Checked exception : celles qu'on va vérifier avec les try/catch (ex : FileNotFound). Erreurs "attendues". (super classe : Exception)
+Checked exception : celles qu'on va vérifier avec les try/catch (ex : FileNotFound). Erreurs "attendues". (super classe : Exception) Vérifiées à la compilation.
 
 Unchecked exception : erreurs inatendues, type NullPointer (super classe : RuntimeException)
