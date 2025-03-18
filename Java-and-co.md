@@ -8,6 +8,8 @@ https://docs.spring.io/spring-data/jpa/reference/repositories/projections.html
 
 (soit en déclarant des interfaces, soit en déclarant des records)
 
+Doc pour construire les requêtes https://docs.spring.io/spring-data/jpa/reference/jpa/query-methods.html
+
 ## Hibernate / Eager
 
 ```
