@@ -51,6 +51,8 @@ https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Ar
 
 https://www.trevorlasn.com/blog/javascript-nullish-coalescing-assignment-operator
 
+https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Intl
+
 # Cypress
 
 https://filiphric.com/cypress-basics-check-attributes-value-and-text
