@@ -67,6 +67,8 @@ https://javaconceptoftheday.com/java-9-try-with-resources-improvements/ (d'autre
 
 https://inside.java/2025/01/28/jvm-start-up/
 
+Validation dans un builder https://softwareengineering.stackexchange.com/questions/241309/builder-pattern-when-to-fail/241319#241319
+
 # Async en Java
 
 ## Création d'un pool de thread
