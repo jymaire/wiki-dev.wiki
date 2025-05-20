@@ -3,6 +3,7 @@ Misc list of IT blogs to follow:
 EN:
 * http://www.martinfowler.com/
 * http://blog.cleancoder.com/
+* https://henrikwarne.com/
 
 FR
 * http://korben.info/
