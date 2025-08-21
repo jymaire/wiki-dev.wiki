@@ -73,6 +73,12 @@ Pour voir les ré allocations de shards en cours :
 
 `GET /_cat/recovery?v&s=start_time:desc&h=start_time,time,bytes_percent,translog_ops_percent,index,shard,type,source_host,target_host&active_only`
 
+Pour voir la configuration (notamment de low watermark): 
+
+`GET /_cluster/settings?include_defaults&flat_settings`
+
+Pour déplacer un noeud de hot vers cold, changer le setting `"index.routing.allocation.include._tier_preference"` de l'index
+
 # Git
 
 Pour ignorer un fichier qui est suivi  
