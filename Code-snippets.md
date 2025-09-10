@@ -79,6 +79,9 @@ Pour voir la configuration (notamment de low watermark):
 
 Pour déplacer un noeud de hot vers cold, changer le setting `"index.routing.allocation.include._tier_preference"` de l'index
 
+
+En cas de problème de place : suppression de données avec delete by query + force merge + reduction du nombre de segments Lucène (sinon ES ne fait que marquer les docs comme supprimés sans libérer de l'espace)
+
 # Git
 
 Pour ignorer un fichier qui est suivi  
