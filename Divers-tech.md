@@ -13,3 +13,7 @@ https://github.com/joelparkerhenderson/architecture-decision-record/tree/main/lo
 https://stackoverflow.com/questions/72252495/in-postgres-field-n-fails-to-include-null-value
 
 https://learnsql.fr/blog/les-cte-sql-expliques-avec-des-exemples/ sortes de tables temporaires
+
+# Cloud
+
+pour avoir un cloud en local https://www.localstack.cloud/
