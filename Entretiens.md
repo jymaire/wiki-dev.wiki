@@ -6,6 +6,8 @@ Merge vs rebase
 
 Qu'est ce que tu recherches lors d'une relecture de PR ?
 
+Qu'est ce qui est le plus important ? ton code ou celui des autres ?
+
 ## Front
 
 Quelles sont les trois étapes possibles d'une promesse ? (en attente, réalisée, rejetée)
