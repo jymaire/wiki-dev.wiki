@@ -24,6 +24,8 @@ Différence equals et ==
 
 Qu’est ce qui se passe au niveau mémoire quand je modifie une chaîne de caractères ?
 
+Différence entre volatile, synchronized et AtomicInteger
+
 Utilisation de logger ? quoi logger ? quand ?
 
 ### Nouveautés Java
