@@ -19,5 +19,7 @@ https://debezium.io/ => pour streamer les events d'une BDD
 
 https://www.usebruno.com/ => remplaçant de Postman
 
+https://github.com/AykutSarac/jsoncrack.com => visualiseur de Json
+
 ## autre 
 https://youtrack.jetbrains.com/issue/IDEA-269281/Unable-to-exit-VI-in-terminal
