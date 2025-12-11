@@ -12,6 +12,9 @@ FR
 * https://www.journalduhacker.net/
 * https://eventuallycoding.com/
 
+Python
+* https://www.arjancodes.com/blog/
+
 Security
 * https://www.incapsula.com/blog/
 
