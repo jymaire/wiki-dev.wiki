@@ -1,1 +1,6 @@
-https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering?utm_source=substack
+https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering
+
+
+https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
+
+https://github.com/oobabooga/text-generation-webui
