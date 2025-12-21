@@ -4,3 +4,6 @@ https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineeri
 https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
 
 https://github.com/oobabooga/text-generation-webui
+
+
+https://lmstudio.ai/ (local)
