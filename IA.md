@@ -7,3 +7,5 @@ https://github.com/oobabooga/text-generation-webui
 
 
 https://lmstudio.ai/ et https://www.jan.ai/ (local)
+
+Modèle à tester Mistral Devstral 24B  https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
