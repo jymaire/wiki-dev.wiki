@@ -14,6 +14,8 @@ https://stackoverflow.com/questions/72252495/in-postgres-field-n-fails-to-includ
 
 https://learnsql.fr/blog/les-cte-sql-expliques-avec-des-exemples/ sortes de tables temporaires
 
+https://www.postgresql.org/docs/current/functions-subquery.html#FUNCTIONS-SUBQUERY-EXISTS pour éviter d'avoir des doublons
+
 # Cloud
 
 pour avoir un cloud en local https://www.localstack.cloud/
