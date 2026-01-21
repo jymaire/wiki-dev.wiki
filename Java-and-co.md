@@ -147,3 +147,7 @@ Le mot clé _synchronize_ a deux rôles :
 Le mot clé _volatile_ ne gère pas l'exclusion mutuelle. Il assure qu'un thread va bien lire la version la plus à jour d'une donnée.
 
 i++ n'est pas thread safe car il y a deux opérations en une (une lecture de i et une écriture de i)
+
+# Ops
+
+Pour générer des images Docker sans dockerfile : https://github.com/GoogleContainerTools/jib
