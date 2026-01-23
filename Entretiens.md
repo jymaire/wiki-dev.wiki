@@ -65,6 +65,8 @@ SERIALIZABLE: The most restrictive level, preventing dirty reads, non-repeatable
 
 ### Nouveautés Java
 
+https://javapro.io/2026/01/20/25-versions-in-30-years-a-brief-history-of-the-java-language/
+
 #### 21 
 - Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
 - string template pour faire comme en Python ou TS `String helloWorld  = STR."Hello \{firstName} \{lastName}";`
