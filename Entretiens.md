@@ -30,6 +30,10 @@ Utilisation de logger ? quoi logger ? quand ?
 
 ### Nouveautés Java
 
-21 : Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
+#### 21 
+- Pattern Matching sur switch (permet de faire un test selon la classe d'un objet par exemple)
+- string template pour faire comme en Python ou TS `String helloWorld  = STR."Hello \{firstName} \{lastName}";`
+
+
 
 Records, Multi lignes strings (text block), mot clé var, Jconsole, plus de précision sur les NPE, Virtual threads (plus légers que threads classiques, stockés comme des objets dans la heap)
