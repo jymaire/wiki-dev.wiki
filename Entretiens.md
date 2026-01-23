@@ -28,6 +28,10 @@ Différence entre volatile, synchronized et AtomicInteger
 
 Utilisation de logger ? quoi logger ? quand ?
 
+IoC : inversion de contrôle, on délégue à un framwork le flux d'exécution du code
+
+DI : injection de dépendances, c'est une implémentation de l'IoC où les dépendances sont injectées dans la classe au lieu d'être créées directement par elle
+
 ### Nouveautés Java
 
 #### 21 
