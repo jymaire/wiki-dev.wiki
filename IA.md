@@ -14,6 +14,8 @@ https://github.com/travisvn/awesome-claude-skills
 
 ## Vocabulaire
 
+NLP : Natural language processing
+
 LLM : Large langual model
 
 RAG : retrieval augmented generation https://www.oracle.com/fr/artificial-intelligence/generative-ai/retrieval-augmented-generation-rag/
