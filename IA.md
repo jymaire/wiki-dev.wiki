@@ -14,6 +14,8 @@ https://github.com/travisvn/awesome-claude-skills
 
 ## Vocabulaire
 
+GPT : generative pretrained transformer (sous type de LLM, basé sur un type d'architecture "transformer")
+
 NLP : Natural language processing
 
 LLM : Large langual model
