@@ -16,6 +16,8 @@ Quelles sont les trois étapes possibles d'une promesse ? (en attente, réalisé
 
 Transaction, Spring Batch, DTO, AOP 
 
+Interface vs classe abstraite
+
 Spring Batch  c’est quoi un chunk ? comment on défini sa valeur ? quelles étapes ? (item reader, processor, writer)
 
 Différence entre JRE et JDK
