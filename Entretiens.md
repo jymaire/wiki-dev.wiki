@@ -28,6 +28,8 @@ Qu’est ce qui se passe au niveau mémoire quand je modifie une chaîne de cara
 
 Différence entre volatile, synchronized et AtomicInteger
 
+Les différents niveaux de cache dans Hibernate
+
 Utilisation de logger ? quoi logger ? quand ?
 
 IoC : inversion de contrôle, on délégue à un framwork le flux d'exécution du code
