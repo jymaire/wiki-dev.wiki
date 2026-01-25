@@ -61,7 +61,9 @@ REPEATABLE_READ: Prevents dirty and non-repeatable reads but allows phantom read
 
 SERIALIZABLE: The most restrictive level, preventing dirty reads, non-repeatable reads, and phantom reads. Ensures complete isolation but may reduce concurrency.
 
+###M Misc
 
+Transient : pour dire qu'un champ ne sera pas sérialisé
 
 ### Nouveautés Java
 
