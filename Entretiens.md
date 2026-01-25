@@ -65,6 +65,11 @@ SERIALIZABLE: The most restrictive level, preventing dirty reads, non-repeatable
 
 Transient : pour dire qu'un champ ne sera pas sérialisé
 
+Final : 
+- sur une variable : création d'une constante
+- sur une méthode : ne sera pas surchargé
+- sur une classe : n'aura pas de classe "fille"
+
 ### Nouveautés Java
 
 https://javapro.io/2026/01/20/25-versions-in-30-years-a-brief-history-of-the-java-language/
