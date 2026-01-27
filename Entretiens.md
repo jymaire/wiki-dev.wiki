@@ -12,6 +12,10 @@ Qu'est ce qui est le plus important ? ton code ou celui des autres ?
 
 Quelles sont les trois étapes possibles d'une promesse ? (en attente, réalisée, rejetée)
 
+Qu'est ce qu'une closure ?
+
+Les scopes d'une variable en JS ?
+
 ## Java/Spring
 
 Transaction, Spring Batch, DTO, AOP 
