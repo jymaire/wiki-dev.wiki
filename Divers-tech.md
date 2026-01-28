@@ -16,6 +16,8 @@ https://learnsql.fr/blog/les-cte-sql-expliques-avec-des-exemples/ sortes de tabl
 
 https://www.postgresql.org/docs/current/functions-subquery.html#FUNCTIONS-SUBQUERY-EXISTS pour éviter d'avoir des doublons
 
+https://postgresql-anonymizer.readthedocs.io/en/stable/ read the url ^^
+
 # Cloud
 
 pour avoir un cloud en local https://www.localstack.cloud/
