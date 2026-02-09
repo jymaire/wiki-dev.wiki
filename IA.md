@@ -1,5 +1,7 @@
 https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering
 
+https://www.reddit.com/r/PromptEngineering/comments/1nt7x7v/after_1000_hours_of_prompt_engineering_i_found/
+
 
 https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
 
