@@ -53,7 +53,7 @@ Si on doit vérifier qu'un message fait partie d'une liste (cas d'un message s'a
                     .containsAnyOf(taille, "la taille doit être", "size must be"));
     // "taille" en local sur PC français et "size" sur PIC
 ```
-# Lecture
+# Lecture / videos
 
 https://ivan.canet.dev/blog/2024/10/07/flee-throwable.html
 
@@ -66,6 +66,8 @@ https://advancedweb.hu/a-categorized-list-of-all-java-and-jvm-features-since-jdk
 https://javaconceptoftheday.com/java-9-try-with-resources-improvements/ (d'autres pages expliquant les changements entre une version et une autre)
 
 https://inside.java/2025/01/28/jvm-start-up/
+
+https://www.youtube.com/@JakobJenkov
 
 Validation dans un builder https://softwareengineering.stackexchange.com/questions/241309/builder-pattern-when-to-fail/241319#241319
 
