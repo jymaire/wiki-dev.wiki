@@ -69,6 +69,8 @@ https://inside.java/2025/01/28/jvm-start-up/
 
 https://www.youtube.com/@JakobJenkov
 
+https://github.com/openjdk/jdk/blob/master/src/java.base/share/classes/java/lang/Record.java
+
 Validation dans un builder https://softwareengineering.stackexchange.com/questions/241309/builder-pattern-when-to-fail/241319#241319
 
 # Async en Java
