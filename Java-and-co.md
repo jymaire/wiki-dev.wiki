@@ -71,6 +71,8 @@ https://www.youtube.com/@JakobJenkov
 
 https://github.com/openjdk/jdk/blob/master/src/java.base/share/classes/java/lang/Record.java
 
+https://nipafx.dev/#channels~~articles dev at Oracle (or at least publish videos on official Java YT channel)
+
 Validation dans un builder https://softwareengineering.stackexchange.com/questions/241309/builder-pattern-when-to-fail/241319#241319
 
 # Async en Java
