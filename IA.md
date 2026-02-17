@@ -23,3 +23,7 @@ NLP : Natural language processing
 LLM : Large langual model
 
 RAG : retrieval augmented generation https://www.oracle.com/fr/artificial-intelligence/generative-ai/retrieval-augmented-generation-rag/
+
+## Théorie
+
+Embedding https://www.ayinedjimi-consultants.fr/ia-quest-ce-qu-un-embedding.html
