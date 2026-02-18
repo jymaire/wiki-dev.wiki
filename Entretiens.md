@@ -18,6 +18,8 @@ Les scopes d'une variable en JS ?
 
 ## Java/Spring
 
+Diff vieux nouveau Java https://javaevolved.github.io/language/flexible-constructor-bodies.html 
+
 Transaction, Spring Batch, DTO, AOP 
 
 Interface vs classe abstraite
