@@ -14,6 +14,8 @@ Modèle à tester Mistral Devstral 24B  https://huggingface.co/mistralai/Devstra
 
 https://github.com/travisvn/awesome-claude-skills
 
+à tester https://github.com/JustVugg/colibri
+
 ## Vocabulaire
 
 GPT : generative pretrained transformer (sous type de LLM, basé sur un type d'architecture "transformer")
